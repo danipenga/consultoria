@@ -13,6 +13,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/fontawesome.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/brands.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/regular.min.css">
 <style>
 :root{
   /* Coluna editorial única no celular; em tela larga, manifesto à esquerda e caminhos à direita.
@@ -92,11 +95,11 @@ a:focus-visible{outline:2px solid var(--wine);outline-offset:3px}
     </span>
   </a>
 
-  <a class="path" href="https://wa.me/15619399115?text=Oi%20Dani%2C%20vim%20pelo%20link%20da%20bio%20e%20quero%20entender%20como%20a%20V%C3%A9rtice%20pode%20cuidar%20do%20marketing%20da%20minha%20empresa." target="_blank" rel="noopener">
+  <a class="path" href="https://www.verticemediaco.com/?utm_source=instagram&utm_medium=bio&utm_campaign=link-da-bio" target="_blank" rel="noopener">
     <span class="tag">Execução</span>
     <h2>Vértice Media Co.</h2>
     <p>Para delegar o marketing da sua empresa: tráfego pago, social media, sites e branding com a equipe da Vértice.</p>
-    <span class="cta"><span>Pedir uma proposta</span>
+    <span class="cta"><span>Conhecer a agência</span>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M6 18 18 6M8.5 6H18v9.5"/></svg>
     </span>
   </a>
@@ -112,17 +115,26 @@ a:focus-visible{outline:2px solid var(--wine);outline-offset:3px}
 </main>
 
 <style>
-.follow{display:flex;flex-direction:column;margin-top:44px;border-top:1px solid var(--line)}
-.follow a{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:15px 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:14px;transition:color .2s ease}
-.follow a span:first-child{font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
-.follow a span:last-child{color:var(--ink-soft);transition:color .2s ease}
-.follow a:hover span:last-child,.follow a:active span:last-child{color:var(--wine)}
+.contact{margin-top:44px;padding-top:30px;border-top:1px solid var(--line)}
+.social{display:flex;justify-content:space-between;gap:8px}
+.social a{display:flex;flex-direction:column;align-items:center;gap:11px;flex:1;min-width:0;text-decoration:none;color:var(--ink)}
+.social .ic{display:grid;place-items:center;width:52px;height:52px;border:1px solid var(--line);border-radius:50%;font-size:17px;transition:background-color .2s ease,border-color .2s ease,color .2s ease}
+.social .lb{font-size:9.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft);white-space:nowrap}
+.social a:hover .ic,.social a:active .ic{background:var(--wine);border-color:var(--wine);color:var(--paper)}
+.mail{margin:28px 0 0;text-align:center;font-size:13px;letter-spacing:.02em}
+.mail a{color:var(--ink-soft);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px;transition:color .2s ease,border-color .2s ease}
+.mail a:hover,.mail a:active{color:var(--wine);border-color:var(--wine)}
 .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin-top:38px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-soft)}
 </style>
-<nav class="follow" aria-label="Redes">
-  <a href="https://www.instagram.com/danipenga" target="_blank" rel="noopener"><span>Instagram</span><span>@danipenga</span></a>
-  <a href="https://www.instagram.com/verticemediaco" target="_blank" rel="noopener"><span>Vértice no Instagram</span><span>@verticemediaco</span></a>
-</nav>
+<div class="contact">
+  <nav class="social" aria-label="Redes e contato">
+    <a href="https://www.instagram.com/danipenga" target="_blank" rel="noopener" aria-label="Instagram da Dani Penga"><span class="ic"><i class="fa-brands fa-instagram" aria-hidden="true"></i></span><span class="lb">Dani Penga</span></a>
+    <a href="https://www.instagram.com/verticemediaco" target="_blank" rel="noopener" aria-label="Instagram da Vértice Media Co."><span class="ic"><i class="fa-brands fa-instagram" aria-hidden="true"></i></span><span class="lb">Vértice</span></a>
+    <a href="https://www.facebook.com/verticemediaco/" target="_blank" rel="noopener" aria-label="Facebook da Vértice Media Co."><span class="ic"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></span><span class="lb">Vértice</span></a>
+    <a href="mailto:contact@verticemediaco.com" aria-label="Enviar e-mail para contact@verticemediaco.com"><span class="ic"><i class="fa-regular fa-envelope" aria-hidden="true"></i></span><span class="lb">E-mail</span></a>
+  </nav>
+  <p class="mail"><a href="mailto:contact@verticemediaco.com">contact@verticemediaco.com</a></p>
+</div>
 <footer class="foot">
   <span>Marketing</span><span>Posicionamento</span><span>Negócios</span>
 </footer>
@@ -137,7 +149,7 @@ a:focus-visible{outline:2px solid var(--wine);outline-offset:3px}
   .manifesto .turn{font-size:24px;margin-top:22px}
   .manifesto .bio{font-size:17px}
   .paths{grid-column:2;grid-row:2;padding-top:118px}
-  .follow{grid-column:2;grid-row:3}
+  .contact{grid-column:2;grid-row:3}
   .foot{margin-top:72px}
 }
 </style>
